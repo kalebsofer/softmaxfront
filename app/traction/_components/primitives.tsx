@@ -140,15 +140,21 @@ export function SectionHead({
   children,
 }: {
   eyebrow?: string;
-  title: string;
+  /** Without one, the eyebrow is the section's heading. */
+  title?: string;
   intro?: string;
   /** Longer text under the title, set by the section. */
   children?: ReactNode;
 }) {
   return (
     <div className="mx-auto mb-6 flex max-w-[720px] flex-col items-center gap-2.5 text-center md:mb-12 md:gap-3">
-      {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-      <h2 className={titleSection}>{title}</h2>
+      {eyebrow && !title && (
+        <h2 className="m-0 leading-none">
+          <Eyebrow>{eyebrow}</Eyebrow>
+        </h2>
+      )}
+      {eyebrow && title && <Eyebrow>{eyebrow}</Eyebrow>}
+      {title && <h2 className={titleSection}>{title}</h2>}
       {intro && <p className={lead}>{intro}</p>}
       {children}
     </div>

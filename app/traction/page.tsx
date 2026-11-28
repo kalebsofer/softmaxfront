@@ -107,7 +107,7 @@ function Faq() {
   const { faq } = copy;
   return (
     <section id="faq" className={section}>
-      <SectionHead eyebrow={faq.eyebrow} title={faq.title} />
+      <SectionHead eyebrow={faq.eyebrow} />
       <div className="mx-auto max-w-[760px] rounded-[20px] border border-tl-divider-subtle bg-tl-card px-3.5 py-1 md:px-6 md:py-3">
         {faq.items.map((item, i) => (
           <details key={item.q} open={i === 0}>

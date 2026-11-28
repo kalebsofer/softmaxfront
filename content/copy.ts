@@ -175,15 +175,20 @@ export const tractionLanding = {
   },
   why: {
     eyebrow: 'Why Traction',
-    title: 'Built for showing up, together.',
     story: {
       intro:
-        "Traction's creator, Kaleb, built the app while in physical rehabilitation following a career-ending football injury. Over eight months of slow physiotherapy, strict nutrition and regular hospital visits, he found two things that would have made the journey easier:",
+        "Traction's creator, Kaleb, built the app while in physical rehabilitation following a career-ending football injury. Over eight months of slow physiotherapy, strict nutrition and regular hospital visits, he found two things that would have made the journey easier.",
       points: [
-        "Celebrating small wins: progress is slow and it's hard to see in the moment, so being less self-critical about off days is super important.",
-        'Although he was incredibly grateful for the support, constantly updating friends, family and specialists on progress became repetitive.',
+        {
+          lead: 'Celebrating small wins.',
+          text: "Progress is slow and it's hard to see in the moment, so being less self-critical about off days is super important.",
+        },
+        {
+          lead: 'Sharing progress without repeating himself.',
+          text: 'Although he was incredibly grateful for the support, constantly updating friends, family and specialists on progress became repetitive.',
+        },
       ],
-      outro: "Here's how Traction addresses those:",
+      outro: 'Traction is built around both.',
     },
     habits: {
       title: 'Build or break a habit',
@@ -237,7 +242,7 @@ export const tractionLanding = {
     },
     milestones: {
       title: 'Milestones',
-      body: 'Gold chips and a burst of confetti for the moments worth marking.',
+      body: 'Earn badges and a burst of confetti for the moments worth marking.',
       earned: ['First week', 'First round'],
       next: '50 sessions',
     },
@@ -367,7 +372,6 @@ export const tractionLanding = {
   },
   faq: {
     eyebrow: 'FAQ',
-    title: 'Questions, answered.',
     items: [
       {
         q: 'What is momentum?',
@@ -395,7 +399,7 @@ export const tractionLanding = {
   cta: {
     eyebrow: 'Get started',
     title: 'Start your first round.',
-    lead: 'Download Traction, pick a habit and invite someone to keep it with you.',
+    lead: 'Download Traction, log a habit, invite someone to keep it with you.',
   },
   badges: {
     appStoreKicker: 'Download on the',

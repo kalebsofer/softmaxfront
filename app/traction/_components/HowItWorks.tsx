@@ -143,7 +143,10 @@ function Step({ item, order }: { item: Item; order: number }) {
   return (
     <Reveal order={order}>
       <article className={`${card} flex h-full flex-col gap-4`}>
-        <h3 className="m-0 text-lg font-medium leading-7 text-tl-text">{item.caption}</h3>
+        <h3 className="m-0 flex gap-2 text-lg font-medium leading-7 text-tl-text">
+          <span className="flex-none font-semibold tabular-nums text-tl-primary">{order + 1}.</span>
+          {item.caption}
+        </h3>
         <div className="mt-auto">
           {'visual' in item ? (
             <LinkWireframe alt={item.alt} />
