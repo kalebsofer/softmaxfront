@@ -2,8 +2,8 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
 export const metadata = {
-  title: 'Traction Health - Privacy Policy',
-  description: 'Privacy Policy for the Traction Health mobile app.',
+  title: 'traxn - Privacy Policy',
+  description: 'Privacy Policy for the traxn mobile app.',
 }
 
 export default function TractionPrivacy() {
@@ -12,12 +12,12 @@ export default function TractionPrivacy() {
       <Navbar />
       <main className="pt-6 md:pt-10 pb-16">
         <div className="container max-w-3xl">
-          <h1 className="text-[34px] md:text-[44px] font-semibold tracking-[-0.04em] leading-[1.05] mb-2 text-ink">Traction Health - Privacy Policy</h1>
+          <h1 className="text-[34px] md:text-[44px] font-semibold tracking-[-0.04em] leading-[1.05] mb-2 text-ink">traxn - Privacy Policy</h1>
           <p className="text-base text-ink/60 mb-8"><strong className="text-ink">Last Updated</strong>: November 26, 2026</p>
 
           <h2 className="font-mono text-xs font-normal uppercase tracking-[0.08em] text-ink/55 mt-12 mb-4 pt-5 border-t border-hairline">Introduction</h2>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">
-            Traction Health (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;), operated by Softmax Ltd, provides the Traction Health mobile application (the &quot;App&quot;). This Privacy Policy explains how we collect, use, share, and protect your personal information when you use our App.
+            traxn (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;), operated by Softmax Ltd, provides the traxn mobile application (the &quot;App&quot;). This Privacy Policy explains how we collect, use, share, and protect your personal information when you use our App.
           </p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">
             By using the App, you agree to the collection and use of information in accordance with this Privacy Policy.
@@ -72,11 +72,11 @@ export default function TractionPrivacy() {
 
           <h3 id="dictation" className="scroll-mt-24 font-mono text-[11px] font-normal uppercase tracking-[0.08em] text-ink/55 mt-8 mb-3">Microphone and Dictation</h3>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">You can speak instead of typing in the Journal and in Goals. The App uses the microphone only after you tap a microphone button, and your device asks for your permission the first time.</p>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Your phone turns what you say into text. Where it cannot do that itself, a speech service processes the audio: Apple&apos;s on iOS, and on Android Google&apos;s or the one set as your phone&apos;s default. That processing is under that company&apos;s own terms. Traction never records or keeps your voice, and your audio never reaches our servers. The text appears in the field for you to read and change, and from then on it is handled exactly like text you type.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Your phone turns what you say into text. Where it cannot do that itself, a speech service processes the audio: Apple&apos;s on iOS, and on Android Google&apos;s or the one set as your phone&apos;s default. That processing is under that company&apos;s own terms. traxn never records or keeps your voice, and your audio never reaches our servers. The text appears in the field for you to read and change, and from then on it is handled exactly like text you type.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">Dictation is always optional. You can turn the microphone off in your device settings at any time and type instead.</p>
 
           <h3 className="font-mono text-[11px] font-normal uppercase tracking-[0.08em] text-ink/55 mt-8 mb-3">Community and Social Data</h3>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Traction Health includes optional community features (shared habits, partnerships, and groups) that let you connect with other people, share your progress, and encourage each other. These features are only available after you create an account with an email address and claim a username; anonymous device-based accounts cannot access community features.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]">traxn includes optional community features (shared habits, partnerships, and groups) that let you connect with other people, share your progress, and encourage each other. These features are only available after you create an account with an email address and claim a username; anonymous device-based accounts cannot access community features.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">When you use community features, the following information is created and processed:</p>
           <ul className="list-disc list-outside ml-6 mb-4 space-y-2 text-base text-ink/60 leading-[1.65]">
             <li><strong className="text-ink">Public profile:</strong> your chosen username (display name), your avatar (provided by your sign-in provider), and the date you joined.</li>
@@ -109,7 +109,7 @@ export default function TractionPrivacy() {
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">If you enable push notifications, we collect your Expo push notification token along with your device platform and model to deliver habit and task reminders.</p>
 
           <h3 id="ad-measurement" className="scroll-mt-24 font-mono text-[11px] font-normal uppercase tracking-[0.08em] text-ink/55 mt-8 mb-3">Ad Measurement (AppsFlyer)</h3>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]">We advertise Traction on Google and Apple. To understand which ads bring people who go on to use the App, and what each of those people costs us, we use AppsFlyer, a mobile measurement company. AppsFlyer acts as our processor: it handles this data on our instructions and under a data processing agreement with us.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]">We advertise traxn on Google and Apple. To understand which ads bring people who go on to use the App, and what each of those people costs us, we use AppsFlyer, a mobile measurement company. AppsFlyer acts as our processor: it handles this data on our instructions and under a data processing agreement with us.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">When it is on.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, ad measurement stays off until you allow it. The App asks you once, after you sign in, and nothing is sent to AppsFlyer unless you choose &quot;Allow&quot;. Everywhere else, ad measurement is on by default. Wherever you are, you can turn it off at any time in Settings &gt; Privacy &gt; Ad measurement, and the App works exactly the same with it off. The App works out which applies from your device&apos;s time zone and region settings, and asks you if it cannot tell.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">What AppsFlyer receives while it is on:</strong></p>
           <ul className="list-disc list-outside ml-6 mb-4 space-y-2 text-base text-ink/60 leading-[1.65]">
@@ -121,7 +121,7 @@ export default function TractionPrivacy() {
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">What AppsFlyer never receives:</strong> your name, email address, phone number or account ID; the names, categories or details of your habits; any health or fitness readings; anything you share with friends or groups. We do not use your device&apos;s advertising ID (IDFA on iPhone, Advertising ID on Android), and we do not ask iOS for permission to track you.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">Google.</strong> For installs that came from a Google ad, AppsFlyer shares these events with Google, so that Google Ads can tell us which of its ads worked. Google acts as an independent controller for this data under its own terms. We tell Google not to use it to show you personalized ads.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">Why, and our legal basis.</strong> We use this information only to measure how well our advertising works, for example how much we spend for each person who creates their first habit. In the European Economic Area, the United Kingdom and Switzerland, our legal basis is your consent, which also covers storing and reading the identifiers on your device under the UK Privacy and Electronic Communications Regulations and the EU ePrivacy rules. Elsewhere, our legal basis is our legitimate interest in measuring and improving our advertising, which we balance against your interests by sending no names, contact details, habit content or health data, using no advertising ID, and letting you switch it off at any time.</p>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">How long we keep it.</strong> We keep the measurement record for an installation while you use Traction, and delete it with your account (within 14 days of you deleting it), or straight away when you turn ad measurement off. AppsFlyer keeps event-level data for 90 days, and aggregated reports that do not identify you for up to 25 months.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">How long we keep it.</strong> We keep the measurement record for an installation while you use traxn, and delete it with your account (within 14 days of you deleting it), or straight away when you turn ad measurement off. AppsFlyer keeps event-level data for 90 days, and aggregated reports that do not identify you for up to 25 months.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">Changing your mind.</strong> Turn off Settings &gt; Privacy &gt; Ad measurement at any time. The App stops sending data to AppsFlyer immediately, and we delete the measurement data we hold for that installation. Turning it off does not affect what was processed before.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">International transfers.</strong> AppsFlyer is based in Israel, which the UK and the EU recognise as providing adequate protection for personal data.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">Your rights.</strong> You can ask us for a copy of this data, or ask us to delete it, by emailing <a href="mailto:support@softmaxco.io" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors">support@softmaxco.io</a>. We will pass deletion requests on to AppsFlyer.</p>
@@ -241,7 +241,7 @@ export default function TractionPrivacy() {
             <br />
             <strong className="text-ink">Website</strong>: <a href="https://softmaxco.io" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors">https://softmaxco.io</a>
           </p>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Traction Health is operated by Softmax Ltd, 46 Regents Park Road, London NW1 7SX, registered in England and Wales under company number 15897507.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]">traxn is operated by Softmax Ltd, 46 Regents Park Road, London NW1 7SX, registered in England and Wales under company number 15897507.</p>
         </div>
       </main>
       <Footer />

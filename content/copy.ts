@@ -11,11 +11,11 @@ export const nav = {
   links: {
     work: 'Work',
     studio: 'Studio',
-    traction: 'Traction',
+    traction: 'traxn',
     team: 'Team',
   },
   messageUs: 'Message us',
-  getTraction: 'Get Traction',
+  getTraction: 'Get traxn',
   menu: 'Menu',
   close: 'Close',
 };
@@ -46,9 +46,9 @@ export const work = {
     imageAlt: 'Founders and Coders workshop',
   },
   traction: {
-    title: 'Traction',
+    title: 'traxn',
     meta: 'Our own product · iOS & Android',
-    imageAlt: 'Traction habit tracker in hand on a London street',
+    imageAlt: 'traxn habit tracker in hand on a London street',
   },
   statement:
     'Strategy, design and engineering from one senior team. We scope thoroughly, ship quickly and hand over completely.',
@@ -116,10 +116,10 @@ export const howWeWork = {
 
 export const traction = {
   eyebrow: 'Our own product',
-  title: 'Traction: the peer-to-peer habit tracker',
+  title: 'traxn: the peer-to-peer habit tracker',
   lead: 'Designed, built and shipped in-house to iOS and Android. The shortest proof that we take products all the way, not just to a prototype.',
   // Links to the app's own page at /traction
-  pageCta: 'Explore Traction',
+  pageCta: 'Explore traxn',
   stats: [
     { value: '2', label: 'platforms' },
     { value: '4', label: 'core screens' },
@@ -142,12 +142,12 @@ export const traction = {
 // Bracketed text is a placeholder still waiting on real copy.
 export const tractionLanding = {
   meta: {
-    title: 'Traction: build better habits together',
+    title: 'traxn: build better habits together',
     description:
-      "The social network for building better habits. Whether you're part of a group to keep each other accountable or on a solo mission to build consistency, Traction is a low-friction interface for setting goals and tracking progress. Free on iOS and Android.",
+      "The social network for building better habits. Whether you're part of a group to keep each other accountable or on a solo mission to build consistency, traxn is a low-friction interface for setting goals and tracking progress. Free on iOS and Android.",
   },
-  brand: 'traction',
-  brandMarkAria: 'Traction home',
+  brand: 'traxn',
+  brandMarkAria: 'traxn home',
   nav: {
     label: 'Main',
     links: [
@@ -161,12 +161,12 @@ export const tractionLanding = {
   },
   hero: {
     title: 'Accountability. Shared.',
-    lead: 'Traction is a free tool to plan and track your goals, and share progress with friends, family or your community.',
+    lead: 'traxn is a free tool to plan and track your goals, and share progress with friends, family or your community.',
     /** The three phones, left to right. */
     screens: [
-      { src: 'android-progress', alt: 'Traction progress screen: momentum by weekday and the month in a calendar' },
-      { src: 'android-home', alt: "Traction home screen: momentum tile, milestones and today's habits" },
-      { src: 'android-community', alt: 'Traction group screen: momentum this round and the members of Physical Recovery' },
+      { src: 'android-progress', alt: 'traxn progress screen: momentum by weekday and the month in a calendar' },
+      { src: 'android-home', alt: "traxn home screen: momentum tile, milestones and today's habits" },
+      { src: 'android-community', alt: 'traxn group screen: momentum this round and the members of Physical Recovery' },
     ],
     milestone: 'First round complete',
     reactions: ['👏', '🔥', '🎉'],
@@ -174,10 +174,10 @@ export const tractionLanding = {
     reactionsAria: 'Reactions: clap, fire and party, 5 in total',
   },
   why: {
-    eyebrow: 'Why Traction',
+    eyebrow: 'Why traxn',
     story: {
       intro:
-        "Traction's creator, Kaleb, built the app while in physical rehabilitation following a career-ending football injury. Over eight months of slow physiotherapy, strict nutrition and regular hospital visits, he found two things that would have made the journey easier.",
+        "traxn's creator, Kaleb, built the app while in physical rehabilitation following a career-ending football injury. Over eight months of slow physiotherapy, strict nutrition and regular hospital visits, he found two things that would have made the journey easier.",
       points: [
         {
           lead: 'Celebrating small wins.',
@@ -188,11 +188,11 @@ export const tractionLanding = {
           text: 'Although he was incredibly grateful for the support, constantly updating friends, family and specialists on progress became repetitive.',
         },
       ],
-      outro: 'Traction is built around both.',
+      outro: 'traxn is built around both.',
     },
     habits: {
       title: 'Build or break a habit',
-      body: "Some habits are ones we're trying to break. Customise how Traction handles them.",
+      body: "Some habits are ones we're trying to break. Customise how traxn handles them.",
       toggle: ['Build', 'Break'],
       toggleAria: 'Goal: Break',
       rows: [
@@ -259,12 +259,12 @@ export const tractionLanding = {
         title: 'Goals.',
         items: [
           {
-            caption: 'Tell Traction your goal, however detailed',
+            caption: 'Tell traxn your goal, however detailed',
             image: 'goal-details',
             alt: 'Your plan: the goal Knee Rehabilitation, the recovery goal and current activity',
           },
           {
-            caption: 'Traction works with you to design a routine',
+            caption: 'traxn works with you to design a routine',
             image: 'goal-habits',
             alt: 'Habits suggested for the goal: rehab exercises, good rest, protein and supplements',
           },
@@ -302,7 +302,7 @@ export const tractionLanding = {
         title: 'Journal.',
         items: [
           {
-            caption: 'Use Traction as your journalling app',
+            caption: 'Use traxn as your journalling app',
             image: 'journal-header',
             alt: 'A journal entry for Tuesday 24 November',
           },
@@ -335,7 +335,7 @@ export const tractionLanding = {
           {
             caption: "Check all these items off from your device's home screen",
             image: 'routine-widget',
-            alt: "The Traction widget on a phone home screen with the routine and the day's tasks",
+            alt: "The traxn widget on a phone home screen with the routine and the day's tasks",
           },
         ],
       },
@@ -386,12 +386,12 @@ export const tractionLanding = {
         a: 'A round is a set stretch of time a group plays together. Everyone starts fresh, and standings and momentum are counted for that round.',
       },
       {
-        q: 'Can I use Traction on my own?',
+        q: 'Can I use traxn on my own?',
         a: 'Yes. You can track habits and tasks solo and start or join a group whenever you like.',
       },
       {
-        q: 'Is Traction on iOS and Android?',
-        a: 'Yes. Traction is available on both the App Store and Google Play.',
+        q: 'Is traxn on iOS and Android?',
+        a: 'Yes. traxn is available on both the App Store and Google Play.',
       },
       { q: 'How much does it cost?', a: "It's free!" },
     ],
@@ -399,15 +399,15 @@ export const tractionLanding = {
   cta: {
     eyebrow: 'Get started',
     title: 'Start your first round.',
-    lead: 'Download Traction, log a habit, invite someone to keep it with you.',
+    lead: 'Download traxn, log a habit, invite someone to keep it with you.',
   },
   badges: {
     appStoreKicker: 'Download on the',
     appStoreName: 'App Store',
-    appStoreAria: 'Download Traction on the App Store',
+    appStoreAria: 'Download traxn on the App Store',
     playKicker: 'Get it on',
     playName: 'Google Play',
-    playAria: 'Get Traction on Google Play',
+    playAria: 'Get traxn on Google Play',
   },
   footer: {
     label: 'Footer',
@@ -524,7 +524,7 @@ export const footer = {
   links: {
     privacy: 'Privacy',
     terms: 'Terms',
-    tractionData: 'Traction data',
+    tractionData: 'traxn data',
   },
   copyrightName: 'Softmax Ltd',
 };

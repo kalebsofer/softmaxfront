@@ -12,8 +12,8 @@ import OpenInAppButton from './OpenInAppButton';
 const CODE_REGEX = /^TRACT-[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/;
 
 export const metadata: Metadata = {
-  title: 'Open in Traction',
-  description: "You've been invited to a shared habit on Traction Health.",
+  title: 'Open in traxn',
+  description: "You've been invited to a shared habit on traxn.",
   // Invite links are private, don't index them.
   robots: { index: false, follow: false },
 };
@@ -75,7 +75,7 @@ function Shell({ children }: { children: React.ReactNode }) {
                 mark at 0.85x the type size with a 0.304em gap. */}
             <Image
               src="/images/traction/traction-lockup-horizontal.svg"
-              alt="Traction"
+              alt="traxn"
               width={83}
               height={16}
               className="h-4 md:h-8 w-auto"
@@ -98,7 +98,7 @@ function MobileBody({
 }) {
   const storeUrl = platform === 'ios' ? APP_STORE_URL : PLAY_STORE_URL;
   const storeLabel =
-    platform === 'ios' ? 'Get Traction on the App Store' : 'Get Traction on Google Play';
+    platform === 'ios' ? 'Get traxn on the App Store' : 'Get traxn on Google Play';
 
   return (
     <>
@@ -106,7 +106,7 @@ function MobileBody({
         You&apos;ve been invited.
       </h1>
       <p className="text-sm md:text-xl text-muted-foreground mb-10 md:mb-16 leading-relaxed">
-        Install Traction Health to accept this shared habit.
+        Install traxn to accept this shared habit.
       </p>
 
       <a
@@ -142,7 +142,7 @@ function DesktopBody({ code, qrSvg }: { code: string; qrSvg: string }) {
         Open this on your phone
       </h1>
       <p className="text-sm md:text-xl text-muted-foreground mb-10 md:mb-16 max-w-sm md:max-w-xl mx-auto leading-relaxed">
-        Scan the QR with your iPhone or Android camera to accept your Traction
+        Scan the QR with your iPhone or Android camera to accept your traxn
         invite.
       </p>
 
@@ -185,7 +185,7 @@ function Malformed() {
         This invite link looks malformed.
       </h1>
       <p className="text-sm md:text-xl text-muted-foreground leading-relaxed">
-        The link you followed isn&apos;t a valid Traction invite. Ask the friend
+        The link you followed isn&apos;t a valid traxn invite. Ask the friend
         who sent it to share it again.
       </p>
     </Shell>

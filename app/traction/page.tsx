@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     title: copy.meta.title,
     description: copy.meta.description,
     url: PAGE_URL,
-    siteName: 'Traction',
+    siteName: 'traxn',
     type: 'website',
   },
   twitter: {
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
-  name: 'Traction',
-  alternateName: 'Traction Health',
+  name: 'traxn',
+  alternateName: 'traxn habits',
   description: copy.meta.description,
   url: PAGE_URL,
   image: `${SITE_URL}/images/traction/icon.png`,

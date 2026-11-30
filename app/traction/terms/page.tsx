@@ -3,8 +3,8 @@ import Footer from '@/components/Footer'
 import Link from 'next/link'
 
 export const metadata = {
-  title: 'Traction Health - Terms of Service',
-  description: 'Terms of Service and End User License Agreement for the Traction Health mobile app.',
+  title: 'traxn - Terms of Service',
+  description: 'Terms of Service and End User License Agreement for the traxn mobile app.',
 }
 
 export default function TractionTerms() {
@@ -13,11 +13,11 @@ export default function TractionTerms() {
       <Navbar />
       <main className="pt-6 md:pt-10 pb-16">
         <div className="container max-w-3xl">
-          <h1 className="text-[34px] md:text-[44px] font-semibold tracking-[-0.04em] leading-[1.05] mb-2 text-ink">Traction Health - Terms of Service &amp; EULA</h1>
+          <h1 className="text-[34px] md:text-[44px] font-semibold tracking-[-0.04em] leading-[1.05] mb-2 text-ink">traxn - Terms of Service &amp; EULA</h1>
           <p className="text-base text-ink/60 mb-8"><strong className="text-ink">Last Updated</strong>: November 24, 2026</p>
 
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">
-            These Terms of Service and End User License Agreement (the &quot;Terms&quot;) govern your use of the Traction Health mobile application (the &quot;App&quot;), operated by <strong className="text-ink">Softmax Ltd</strong> (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). By downloading, accessing, or using the App, you agree to be bound by these Terms and by our <Link href="/traction/privacy" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors">Privacy Policy</Link>. If you do not agree, do not use the App.
+            These Terms of Service and End User License Agreement (the &quot;Terms&quot;) govern your use of the traxn mobile application (the &quot;App&quot;), operated by <strong className="text-ink">Softmax Ltd</strong> (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). By downloading, accessing, or using the App, you agree to be bound by these Terms and by our <Link href="/traction/privacy" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors">Privacy Policy</Link>. If you do not agree, do not use the App.
           </p>
 
           <h2 className="font-mono text-xs font-normal uppercase tracking-[0.08em] text-ink/55 mt-12 mb-4 pt-5 border-t border-hairline">1. License</h2>
@@ -78,7 +78,7 @@ export default function TractionTerms() {
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">These Terms are governed by and construed in accordance with the laws of England and Wales, and any disputes arising under or in connection with these Terms are subject to the exclusive jurisdiction of the courts located in London, UK.</p>
 
           <h2 className="font-mono text-xs font-normal uppercase tracking-[0.08em] text-ink/55 mt-12 mb-4 pt-5 border-t border-hairline">14. Contact</h2>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Questions about these Terms? Contact us at <a href="mailto:support@softmaxco.io" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors">support@softmaxco.io</a>. Traction Health is operated by Softmax Ltd, 46 Regents Park Road, London NW1 7SX, registered in England and Wales under company number 15897507.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Questions about these Terms? Contact us at <a href="mailto:support@softmaxco.io" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors">support@softmaxco.io</a>. traxn is operated by Softmax Ltd, 46 Regents Park Road, London NW1 7SX, registered in England and Wales under company number 15897507.</p>
         </div>
       </main>
       <Footer />
