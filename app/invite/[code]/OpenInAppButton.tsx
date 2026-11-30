@@ -25,7 +25,7 @@ export default function OpenInAppButton({ code }: { code: string }) {
       onClick={onClick}
       className="block w-full text-sm md:text-lg font-medium text-muted-foreground hover:text-foreground transition-colors py-3 md:py-4 border border-border rounded-full"
     >
-      Already have it? Open in Traction
+      Already have it? Open in traxn
     </button>
   );
 }

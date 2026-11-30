@@ -83,21 +83,21 @@ export default function TractionFeatures() {
         >
           <Image
             src="/images/traction/Home - 2778.png"
-            alt="Traction home screen"
+            alt="traxn home screen"
             width={1284}
             height={2778}
             className={screenshot}
           />
           <Image
             src="/images/traction/Schedule - 2778.png"
-            alt="Traction schedule screen"
+            alt="traxn schedule screen"
             width={1284}
             height={2778}
             className={`${screenshot} translate-y-4 md:translate-y-6`}
           />
           <Image
             src="/images/traction/Calendar - 2778.png"
-            alt="Traction calendar screen"
+            alt="traxn calendar screen"
             width={1284}
             height={2778}
             className={`${screenshot} hidden md:block`}
