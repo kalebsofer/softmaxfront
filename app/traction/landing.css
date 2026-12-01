@@ -1,5 +1,5 @@
 /*
- * Traction landing page (app/traction/page.tsx). Tokens mirror the Traction
+ * traxn landing page (app/traction/page.tsx). Tokens mirror the traxn
  * design system, whose names are the app's theme keys. The page follows the
  * visitor's color scheme: light by default, dark when they prefer it.
  * Layout and type live in Tailwind classes on the components; this file holds

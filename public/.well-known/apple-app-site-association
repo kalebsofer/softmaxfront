@@ -4,7 +4,7 @@
       {
         "appIDs": ["VKK86STFQ9.com.kalebrsofer.tractionhealth"],
         "components": [
-          { "/": "/invite/*", "comment": "Traction invite redemption" }
+          { "/": "/invite/*", "comment": "traxn invite redemption" }
         ]
       }
     ]

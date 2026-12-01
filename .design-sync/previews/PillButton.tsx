@@ -5,7 +5,7 @@ export function HeaderActions() {
     <div className="flex items-center gap-[9px] bg-paper p-6">
       <PillButton tone="outline">Message us</PillButton>
       <PillButton tone="signal">Book a call</PillButton>
-      <PillButton>Get Traction</PillButton>
+      <PillButton>Get traxn</PillButton>
     </div>
   );
 }

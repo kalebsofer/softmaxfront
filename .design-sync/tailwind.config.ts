@@ -2,7 +2,7 @@ import type { Config } from 'tailwindcss';
 import site from '../tailwind.config';
 
 // Compiles the stylesheet shipped to claude.ai/design. Content is the Softmax
-// site's own source (Traction pages excluded), so every class the site uses
+// site's own source (traxn pages excluded), so every class the site uses
 // exists in the output; the safelist adds the general layout utilities and
 // brand colors a design built with the system will reach for.
 const brand = 'paper|ink|wash|hairline';

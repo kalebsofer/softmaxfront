@@ -55,7 +55,7 @@ export default async function OpenGraphImage() {
           }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element -- the renderer needs a plain img */}
-          <img src={lockup} alt="" height={36} width={186} />
+          <img src={lockup} alt="" height={36} width={137} />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
             <div
               style={{

@@ -24,7 +24,7 @@ import './landing.css';
 const SITE_URL = 'https://www.softmaxco.io';
 const PAGE_URL = `${SITE_URL}/traction`;
 
-// The Traction design system: Satoshi Bold for display, Inter for everything else.
+// The traxn design system: Satoshi Bold for display, Inter for everything else.
 const satoshi = localFont({
   src: [{ path: './_fonts/Satoshi-Bold.otf', weight: '700', style: 'normal' }],
   variable: '--font-satoshi',
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     title: copy.meta.title,
     description: copy.meta.description,
     url: PAGE_URL,
-    siteName: 'Traction',
+    siteName: 'traxn',
     type: 'website',
   },
   twitter: {
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
-  name: 'Traction',
-  alternateName: 'Traction Health',
+  name: 'traxn',
+  alternateName: 'traxn habits',
   description: copy.meta.description,
   url: PAGE_URL,
   image: `${SITE_URL}/images/traction/icon.png`,
@@ -107,7 +107,7 @@ function Faq() {
   const { faq } = copy;
   return (
     <section id="faq" className={section}>
-      <SectionHead eyebrow={faq.eyebrow} title={faq.title} />
+      <SectionHead eyebrow={faq.eyebrow} />
       <div className="mx-auto max-w-[760px] rounded-[20px] border border-tl-divider-subtle bg-tl-card px-3.5 py-1 md:px-6 md:py-3">
         {faq.items.map((item, i) => (
           <details key={item.q} open={i === 0}>

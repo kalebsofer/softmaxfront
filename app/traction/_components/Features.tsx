@@ -312,17 +312,14 @@ function Milestones() {
 export default function Features() {
   return (
     <section id="why" className={section}>
-      <SectionHead eyebrow={why.eyebrow} title={why.title}>
-        <div className={`${lead} mt-2 flex flex-col gap-4 self-stretch text-left`}>
+      <SectionHead eyebrow={why.eyebrow}>
+        <div className={`${lead} flex flex-col gap-4 self-stretch text-left`}>
           <p className="m-0">{why.story.intro}</p>
-          <ul className="m-0 flex list-none flex-col gap-3 p-0">
-            {why.story.points.map((point) => (
-              <li key={point} className="flex gap-3">
-                <span aria-hidden="true" className="mt-[0.6em] h-1.5 w-1.5 flex-none rounded-full bg-tl-primary" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
+          {why.story.points.map((point) => (
+            <p key={point.lead} className="m-0">
+              <strong className="font-semibold text-tl-text">{point.lead}</strong> {point.text}
+            </p>
+          ))}
           <p className="m-0 font-medium text-tl-text">{why.story.outro}</p>
         </div>
       </SectionHead>
