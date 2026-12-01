@@ -161,7 +161,7 @@ export const tractionLanding = {
   },
   hero: {
     title: 'Accountability. Shared.',
-    lead: 'traxn is a free tool to plan and track your goals, and share progress with your community.',
+    lead: 'traxn is a free tool to set goals, track habits, and share progress with your community.',
     /** The three phones, left to right. */
     screens: [
       { src: 'android-progress', alt: 'traxn progress screen: momentum by weekday and the month in a calendar' },
