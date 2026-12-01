@@ -161,7 +161,7 @@ export const tractionLanding = {
   },
   hero: {
     title: 'Accountability. Shared.',
-    lead: 'traxn is a free tool to plan and track your goals, and share progress with friends, family or your community.',
+    lead: 'traxn is a free tool to set goals, track habits, and share progress with your community.',
     /** The three phones, left to right. */
     screens: [
       { src: 'android-progress', alt: 'traxn progress screen: momentum by weekday and the month in a calendar' },
@@ -184,8 +184,8 @@ export const tractionLanding = {
           text: "Progress is slow and it's hard to see in the moment, so being less self-critical about off days is super important.",
         },
         {
-          lead: 'Sharing progress without repeating himself.',
-          text: 'Although he was incredibly grateful for the support, constantly updating friends, family and specialists on progress became repetitive.',
+          lead: 'Sharing progress.',
+          text: 'While incredibly grateful for the support, constantly updating friends, family, and specialists on progress became repetitive.',
         },
       ],
       outro: 'traxn is built around both.',

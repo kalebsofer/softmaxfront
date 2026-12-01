@@ -24,7 +24,7 @@ import './landing.css';
 const SITE_URL = 'https://www.softmaxco.io';
 const PAGE_URL = `${SITE_URL}/traction`;
 
-// The Traction design system: Satoshi Bold for display, Inter for everything else.
+// The traxn design system: Satoshi Bold for display, Inter for everything else.
 const satoshi = localFont({
   src: [{ path: './_fonts/Satoshi-Bold.otf', weight: '700', style: 'normal' }],
   variable: '--font-satoshi',

@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 import { APP_STORE_URL, PLAY_STORE_URL, detectPlatform } from '@/lib/traction';
 import OpenInAppButton from './OpenInAppButton';
 
-// Code shape shared with the Traction Health mobile app. Uppercase, no I/L/O/1
+// Code shape shared with the traxn mobile app. Uppercase, no I/L/O/1
 // to avoid visual ambiguity when typed/spoken.
 const CODE_REGEX = /^TRACT-[ABCDEFGHJKMNPQRSTUVWXYZ23456789]{6}$/;
 
@@ -76,7 +76,7 @@ function Shell({ children }: { children: React.ReactNode }) {
             <Image
               src="/images/traction/traction-lockup-horizontal.svg"
               alt="traxn"
-              width={83}
+              width={61}
               height={16}
               className="h-4 md:h-8 w-auto"
             />

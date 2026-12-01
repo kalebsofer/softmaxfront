@@ -1,5 +1,5 @@
 /**
- * Store links for the Traction Health mobile app, shared by the marketing
+ * Store links for the traxn mobile app, shared by the marketing
  * site, the landing page and the invite flow so the ids live in one place.
  */
 

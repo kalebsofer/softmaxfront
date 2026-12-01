@@ -23,7 +23,7 @@ function StoreBadges({ stacked = false }: { stacked?: boolean }) {
   );
 }
 
-/** The route to Traction's own page, the section's primary call to action. */
+/** The route to traxn's own page, the section's primary call to action. */
 function PageLink({ stacked = false }: { stacked?: boolean }) {
   return (
     <Link
@@ -75,7 +75,7 @@ export default function TractionFeatures() {
           </div>
         </div>
 
-        {/* The screenshots are a second, larger route to the Traction page. */}
+        {/* The screenshots are a second, larger route to the traxn page. */}
         <Link
           href="/traction"
           aria-label={traction.pageCta}

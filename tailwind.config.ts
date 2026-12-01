@@ -22,7 +22,7 @@ export default {
       fontFamily: {
         sans: ["Archivo", "Helvetica", "Arial", "sans-serif"],
         mono: ['"JetBrains Mono"', "monospace"],
-        // Traction landing page only; the variables come from next/font in app/traction.
+        // traxn landing page only; the variables come from next/font in app/traction.
         satoshi: ["var(--font-satoshi)", "var(--font-inter)", "system-ui", "sans-serif"],
         inter: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
@@ -31,7 +31,7 @@ export default {
         ink: "#0a0a0a",
         wash: "#f4f2ee",
         hairline: "rgba(10,10,10,0.08)",
-        // Traction landing page tokens, defined in app/traction/landing.css.
+        // traxn landing page tokens, defined in app/traction/landing.css.
         tl: {
           text: "var(--tl-text)",
           "text-secondary": "var(--tl-text-secondary)",
