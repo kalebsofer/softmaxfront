@@ -19,7 +19,16 @@ export default {
       },
     },
     extend: {
+      // Softmax Co site breakpoint (design system layout token bp-desktop).
+      // bp-tablet is Tailwind's own md (768px).
+      screens: {
+        desk: "1100px",
+      },
       fontFamily: {
+        // Softmax Co site families; the variables come from next/font in app/(smc)/layout.tsx.
+        "smc-display": ["var(--font-archivo)", '"Helvetica Neue"', "Arial", "sans-serif"],
+        "smc-sans": ["var(--font-plex-sans)", '"Helvetica Neue"', "Arial", "sans-serif"],
+        "smc-mono": ["var(--font-plex-mono)", "ui-monospace", "Menlo", "monospace"],
         sans: ["Archivo", "Helvetica", "Arial", "sans-serif"],
         mono: ['"JetBrains Mono"', "monospace"],
         // traxn landing page only; the variables come from next/font in app/traction.
@@ -27,6 +36,19 @@ export default {
         inter: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
       colors: {
+        // Softmax Co design system color tokens (tokens.json). The unprefixed
+        // paper/ink below belong to the legacy legal and traxn-adjacent pages.
+        smc: {
+          paper: "#F4F1EA",
+          sheet: "#FBFAF6",
+          ink: "#141414",
+          stone: "#D8D5CE",
+          graphite: "#5E5C58",
+          signal: "#FF4A1C",
+          "signal-text": "#C2330B",
+          "ink-muted": "#A8A59E",
+          "shot-ground": "#E9E6DF",
+        },
         paper: "#fbfaf8",
         ink: "#0a0a0a",
         wash: "#f4f2ee",
