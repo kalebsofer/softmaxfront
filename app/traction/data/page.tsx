@@ -35,7 +35,7 @@ export default function TractionDataDeletion() {
             <li>All habits and tasks you created</li>
             <li>Completion logs and streak data</li>
             <li>Journal entries</li>
-            <li>Goals, your answers, the plans drafted for you, and your Goals usage</li>
+            <li>Goals, your conversations with the coach, the plans drafted for you, the values you recorded, and your Goals usage</li>
             <li>Community data: connections, shared habits, comments, nudges, reactions, group memberships, blocks, and reports; comments, nudges, and reactions you sent to others are removed from their views</li>
             <li>Push notification tokens and device profiles</li>
             <li>Settings and preferences</li>
