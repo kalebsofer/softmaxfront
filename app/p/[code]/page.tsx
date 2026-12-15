@@ -6,6 +6,7 @@ import QRCode from 'qrcode';
 import type { Metadata } from 'next';
 import Footer from '@/components/Footer';
 import OpenInAppButton from '@/components/OpenInAppButton';
+import { tractionLanding as landing } from '@/content/copy';
 import { APP_STORE_URL, PLAY_STORE_URL, detectPlatform } from '@/lib/traction';
 import {
   appStoreRedeemUrl,
@@ -55,7 +56,8 @@ export async function generateMetadata({ params }: { params: { code: string } })
   const title = result.state === 'active' ? `A gift from ${result.partner.displayName}` : 'traxn';
   return {
     title,
-    description: 'A traxn Pro offer from a creator you follow.',
+    /** Outside the partner's countries the page says nothing of the offer (K83), nor does its preview. */
+    description: result.state === 'country' ? landing.hero.lead : 'A traxn Pro offer from a creator you follow.',
     /** Partner links are shared by creators, not found by search. */
     robots: { index: false, follow: false },
   };
@@ -79,8 +81,9 @@ export default async function PartnerPage({ params }: { params: { code: string }
     case 'active':
       return <Active partner={result.partner} platform={platform} />;
     case 'ended':
+      return <Ended name={result.displayName} code={code} platform={platform} />;
     case 'country':
-      return <Ended name={result.displayName} reason={result.state} code={code} platform={platform} />;
+      return <Plain platform={platform} />;
     case 'unavailable':
       return <Unavailable code={code} platform={platform} />;
     default:
@@ -121,26 +124,27 @@ function Active({ partner, platform }: { partner: Partner; platform: PartnerPlat
   );
 }
 
-function Ended({
-  name,
-  reason,
-  code,
-  platform,
-}: {
-  name: string;
-  reason: 'ended' | 'country';
-  code: string;
-  platform: PartnerPlatform;
-}) {
+function Ended({ name, code, platform }: { name: string; code: string; platform: PartnerPlatform }) {
   return (
     <Shell foot={<Foot />}>
-      <Heading>
-        {reason === 'ended'
-          ? `${possessive(name)} offer has ended`
-          : `${possessive(name)} offer is not available where you are`}
-      </Heading>
+      <Heading>{possessive(name)} offer has ended</Heading>
       <Lead>traxn is free to use, and Pro is there when you want it.</Lead>
       <PlainStoreButtons platform={platform} deepLink={partnerDeepLink(code)} />
+    </Shell>
+  );
+}
+
+/**
+ * A visitor outside the partner's countries (K83): the plain download page,
+ * with no partner, no offer and no code, so the "Open in traxn" fallback is
+ * left out too, as it would carry the code into the app.
+ */
+function Plain({ platform }: { platform: PartnerPlatform }) {
+  return (
+    <Shell foot={<Foot />}>
+      <Heading>{landing.hero.title}</Heading>
+      <Lead>{landing.hero.lead}</Lead>
+      <PlainStoreButtons platform={platform} deepLink={null} />
     </Shell>
   );
 }
