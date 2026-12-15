@@ -5,7 +5,7 @@ import QRCode from 'qrcode';
 import type { Metadata } from 'next';
 import Footer from '@/components/Footer';
 import { APP_STORE_URL, PLAY_STORE_URL, detectPlatform } from '@/lib/traction';
-import OpenInAppButton from './OpenInAppButton';
+import OpenInAppButton from '@/components/OpenInAppButton';
 
 // Code shape shared with the traxn mobile app. Uppercase, no I/L/O/1
 // to avoid visual ambiguity when typed/spoken.
@@ -116,7 +116,7 @@ function MobileBody({
         {storeLabel}
       </a>
 
-      <OpenInAppButton code={code} />
+      <OpenInAppButton deepLink={`tractionhealth://invite/${code}`} />
 
       <div className="mt-10 md:mt-16 pt-6 md:pt-10 border-t border-border">
         <p className="text-xs md:text-sm uppercase tracking-wider text-muted-foreground mb-2 md:mb-3">

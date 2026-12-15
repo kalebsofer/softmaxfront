@@ -49,6 +49,12 @@ This repository contains the source code for the Softmax corporate website. Buil
    ```
    Edit `.env.local` with your specific configuration.
 
+   The traxn partner landing page (`/p/[code]`) reads two server-only variables:
+   - `PARTNER_API_URL`: the traxn backend's base URL, such as `https://api.softmaxco.io`.
+   - `PARTNER_SITE_AUTH`: the backend's `PARTNER_SITE_AUTH` value, sent as the whole `Authorization` header.
+
+   Without them the page still renders the code and the store button, with no partner name, offer or end date.
+
 4. Start the development server:
    ```
    npm run dev
