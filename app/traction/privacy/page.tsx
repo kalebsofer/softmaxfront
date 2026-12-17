@@ -13,7 +13,7 @@ export default function TractionPrivacy() {
       <main className="pt-6 md:pt-10 pb-16">
         <div className="container max-w-3xl">
           <h1 className="text-[34px] md:text-[44px] font-semibold tracking-[-0.04em] leading-[1.05] mb-2 text-ink">traxn - Privacy Policy</h1>
-          <p className="text-base text-ink/60 mb-8"><strong className="text-ink">Last Updated</strong>: December 15, 2026</p>
+          <p className="text-base text-ink/60 mb-8"><strong className="text-ink">Last Updated</strong>: December 17, 2026</p>
 
           <h2 className="font-mono text-xs font-normal uppercase tracking-[0.08em] text-ink/55 mt-12 mb-4 pt-5 border-t border-hairline">Introduction</h2>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">
@@ -121,7 +121,7 @@ export default function TractionPrivacy() {
 
           <h3 id="ad-measurement" className="scroll-mt-24 font-mono text-[11px] font-normal uppercase tracking-[0.08em] text-ink/55 mt-8 mb-3">Ad Measurement (AppsFlyer)</h3>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">We advertise traxn on Google and Apple. To understand which ads bring people who go on to use the App, and what each of those people costs us, we use AppsFlyer, a mobile measurement company. AppsFlyer acts as our processor: it handles this data on our instructions and under a data processing agreement with us.</p>
-          <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">When it is on.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, ad measurement stays off until you allow it. The App asks you once, after you sign in, and nothing is sent to AppsFlyer unless you choose &quot;Allow&quot;. Everywhere else, ad measurement is on by default. Wherever you are, you can turn it off at any time in Settings &gt; Privacy &gt; Ad measurement, and the App works exactly the same with it off. The App works out which applies from your device&apos;s time zone and region settings, and asks you if it cannot tell.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">When it is on.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, ad measurement stays off until you allow it. The App asks you after you sign in, and asks again if what it covers changes, and nothing is sent to AppsFlyer unless you choose &quot;Allow&quot;. Everywhere else, ad measurement is on by default. Wherever you are, you can turn it off at any time in Settings &gt; Privacy &gt; Ad measurement, and the App works exactly the same with it off. The App works out which applies from your device&apos;s time zone and region settings, and asks you if it cannot tell.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]"><strong className="text-ink">What AppsFlyer receives while it is on:</strong></p>
           <ul className="list-disc list-outside ml-6 mb-4 space-y-2 text-base text-ink/60 leading-[1.65]">
             <li>a random ID that AppsFlyer creates for this installation of the App, and a random ID we create for it (neither is your name, email or account ID);</li>
