@@ -5,9 +5,13 @@
         "appIDs": ["VKK86STFQ9.com.kalebrsofer.tractionhealth"],
         "components": [
           { "/": "/invite/*", "comment": "traxn invite redemption" },
+          { "/": "/auth/tiktok*", "comment": "TikTok sign-in coming back to the app" },
           { "/": "/p/*", "comment": "traxn Pro partner codes" }
         ]
       }
     ]
+  },
+  "webcredentials": {
+    "apps": ["VKK86STFQ9.com.kalebrsofer.tractionhealth"]
   }
 }
