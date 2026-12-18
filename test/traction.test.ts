@@ -6,6 +6,7 @@ import {
   DEFAULT_CAMPAIGN,
   TRACTION_CHANNELS,
   channelDestination,
+  channelLink,
   channelMediaSource,
   isBot,
   isTractionChannel,
@@ -55,7 +56,7 @@ describe('channel allow-list', () => {
 
   it('never shadows a static route under /traction', () => {
     const reserved = reservedTractionNames();
-    expect(reserved).toEqual(expect.arrayContaining(['get', 'data', 'privacy', 'terms', 'opengraph-image']));
+    expect(reserved).toEqual(expect.arrayContaining(['get', 'data', 'privacy', 'terms', 'qr-code', 'opengraph-image']));
     for (const name of reserved) expect(isTractionChannel(name)).toBe(false);
   });
 
@@ -72,6 +73,12 @@ describe('channel allow-list', () => {
       expect(pid).toBe(`traxn_${channel}`);
       expect(pid.endsWith('_int')).toBe(false);
     }
+  });
+});
+
+describe('channelLink', () => {
+  it('is the public URL of the channel route', () => {
+    expect(channelLink('qr')).toBe('https://www.softmaxco.io/traction/qr');
   });
 });
 
