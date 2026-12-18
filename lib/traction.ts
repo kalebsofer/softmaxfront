@@ -64,6 +64,11 @@ export const TRACTION_CHANNELS = [
 
 export type TractionChannel = (typeof TRACTION_CHANNELS)[number];
 
+/** The public link for an owned channel. */
+export function channelLink(channel: TractionChannel): string {
+  return `https://www.softmaxco.io/traction/${channel}`;
+}
+
 export function isTractionChannel(value: string): value is TractionChannel {
   return (TRACTION_CHANNELS as readonly string[]).includes(value);
 }
