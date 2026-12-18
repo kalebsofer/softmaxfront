@@ -13,7 +13,7 @@ export default function TractionPrivacy() {
       <main className="pt-6 md:pt-10 pb-16">
         <div className="container max-w-3xl">
           <h1 className="text-[34px] md:text-[44px] font-semibold tracking-[-0.04em] leading-[1.05] mb-2 text-ink">traxn - Privacy Policy</h1>
-          <p className="text-base text-ink/60 mb-8"><strong className="text-ink">Last Updated</strong>: December 17, 2026</p>
+          <p className="text-base text-ink/60 mb-8"><strong className="text-ink">Last Updated</strong>: December 18, 2026</p>
 
           <h2 className="font-mono text-xs font-normal uppercase tracking-[0.08em] text-ink/55 mt-12 mb-4 pt-5 border-t border-hairline">Introduction</h2>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">
@@ -34,6 +34,14 @@ export default function TractionPrivacy() {
           </ul>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">You may also provide optional profile information such as date of birth and an avatar.</p>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">You can sign up using email and password, Google Sign-In, or Apple Sign-In. If you use a third-party sign-in method, we receive your name and email address from that provider. We also support anonymous device-based accounts that do not require personal contact information.</p>
+          <p className="text-base text-ink/60 mb-4 leading-[1.65]">Depending on your version of the App and where you are, you may also be able to sign in in these ways. Each one is optional, and you can see and remove the ways linked to your account in Settings, under Security, as long as one is left.</p>
+          <ul className="list-disc list-outside ml-6 mb-4 space-y-2 text-base text-ink/60 leading-[1.65]">
+            <li><strong className="text-ink">Phone number.</strong> Firebase (Google) sends a one-time code to your phone by text message and checks it. Your phone number is stored with your sign-in account in Firebase, and the App shows it to you in Settings. To stop abuse, Firebase also checks that the request comes from our genuine App, using Play Integrity on Android and Apple&apos;s push service or a reCAPTCHA check on iOS. Google may process your phone number to prevent spam and abuse of its services.</li>
+            <li><strong className="text-ink">Email code.</strong> We email you a six-digit code instead of using a password. We send the email through Postmark: Postmark receives your email address and the code, and we switch off its open and link tracking. While a code is waiting to be used, we keep a scrambled (keyed hash) form of your address and of the code, with the IP address and device identifier that asked for it, to limit repeated requests; we delete these records within 2 days. Your email address is stored with your sign-in account in Firebase.</li>
+            <li><strong className="text-ink">Passkey.</strong> Your device or password manager (such as iCloud Keychain or Google Password Manager) creates the passkey and keeps its private key. We store only the public key, an identifier for it, a counter, how your device connects to it, an optional name you give it, and when it was created and last used. Your fingerprint, face or device code is checked on your device and never reaches us.</li>
+            <li><strong className="text-ink">TikTok.</strong> If you sign in with TikTok, TikTok asks you to allow us its basic profile information. We receive your TikTok account identifier for traxn (an ID that TikTok creates for our app) and your TikTok display name. We store the identifier to recognize you next time and use the display name as the name on your account. We do not receive your TikTok email address, phone number, videos, followers or messages, and we use TikTok&apos;s access token once and do not keep it. TikTok&apos;s handling of your data is under the <a href="https://www.tiktok.com/legal/privacy-policy" className="text-ink underline underline-offset-4 hover:text-ink/60 transition-colors" target="_blank" rel="noopener noreferrer">TikTok Privacy Policy</a>.</li>
+            <li><strong className="text-ink">Apple on Android.</strong> Sign in with Apple also works on Android, through a page from Apple, and we receive the same name and email address as on iPhone.</li>
+          </ul>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">If you use the App with a device-based account and then sign in to an account you already have, what you tracked can move to that account: your habits and check-ins, tasks, journal entries, connections and groups. Where both have something, the App asks you what to keep. What it says will be deleted is removed from view straight away and permanently deleted after 14 days. We keep a record that the move happened, with identifiers and counts and no names or text, until the account is deleted.</p>
 
           <h3 className="font-mono text-[11px] font-normal uppercase tracking-[0.08em] text-ink/55 mt-8 mb-3">Health and Fitness Data</h3>
@@ -159,7 +167,9 @@ export default function TractionPrivacy() {
           <h2 className="font-mono text-xs font-normal uppercase tracking-[0.08em] text-ink/55 mt-12 mb-4 pt-5 border-t border-hairline">How We Share Your Information</h2>
           <p className="text-base text-ink/60 mb-4 leading-[1.65]">We share your information only with the following service providers, solely to operate and maintain the App:</p>
           <ul className="list-disc list-outside ml-6 mb-4 space-y-2 text-base text-ink/60 leading-[1.65]">
-            <li><strong className="text-ink">Firebase (Google)</strong> - authentication, file storage: email, name, auth tokens, bug report attachments.</li>
+            <li><strong className="text-ink">Firebase (Google)</strong> - authentication, file storage: email, name, phone number if you sign in with it (and the text message with your code), auth tokens, bug report attachments.</li>
+            <li><strong className="text-ink">Postmark</strong> - sending sign-in codes by email, only if you sign in with an email code: your email address and the code, with open and link tracking off.</li>
+            <li><strong className="text-ink">TikTok</strong> - signing in with TikTok, only if you choose it: TikTok tells us your TikTok account identifier for traxn and your display name. We send TikTok nothing about you beyond the sign-in request.</li>
             <li><strong className="text-ink">Sentry</strong> - crash reporting and performance monitoring: crash logs, performance metrics, device info.</li>
             <li><strong className="text-ink">LogRocket</strong> - session replay and error debugging: user ID, session interaction data, error events.</li>
             <li><strong className="text-ink">Expo</strong> - push notification delivery: push notification tokens, device platform.</li>
@@ -192,6 +202,7 @@ export default function TractionPrivacy() {
             <li>Data we delete can remain in our database host&apos;s backups for up to 7 days. Journal entries in a backup remain encrypted.</li>
             <li>Daily totals synced from Apple Health or Health Connect are retained with the linked habit and deleted with the habit or the account.</li>
             <li>Purchase history and partner codes are kept while you have an account. When your account is permanently deleted, we keep a record of each purchase and any partner it came from, with the store&apos;s transaction numbers and identifiers but without your name or email, because we need it for our accounts, for refunds and to pay partners.</li>
+            <li>Records of email sign-in codes (a keyed hash of the address and the code, the IP address and the device identifier) are deleted within 2 days. Passkeys and the TikTok identifier linked to your account are kept until you remove them or delete your account.</li>
             <li>Crash and diagnostic logs are retained according to the retention policies of our service providers (Sentry and LogRocket).</li>
             <li>Ad measurement records are kept while you use the App and deleted with your account or when you turn ad measurement off; AppsFlyer keeps event-level data for 90 days and aggregated reports for up to 25 months.</li>
             <li>Bug reports and feedback are retained to improve the App and may be removed upon request.</li>
