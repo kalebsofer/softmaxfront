@@ -21,9 +21,6 @@ const CODE_RE = /^[A-HJKMNP-Z2-9]{4,12}$/;
 /** How long the page waits for the backend before it renders without it. */
 const BACKEND_TIMEOUT_MS = 2500;
 
-/** Link previews and crawlers that open a link without a person behind it. */
-const BOT_RE = /bot|crawler|spider|slurp|facebookexternalhit|embedly|preview|whatsapp|telegram|discord|skype/i;
-
 export type PartnerPlatform = 'ios' | 'android' | 'desktop';
 
 /** A partner whose code can be used now. `endsAt` is an ISO time or null. */
@@ -112,10 +109,6 @@ export function formatEndDate(iso: string): string | null {
     year: 'numeric',
     timeZone: 'Europe/London',
   }).format(date);
-}
-
-export function isBot(userAgent: string): boolean {
-  return BOT_RE.test(userAgent);
 }
 
 /** A two-letter country from Vercel's edge, or null outside Vercel. */

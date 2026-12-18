@@ -1,11 +1,8 @@
 import { AppleIcon, PlayIcon } from '@/components/StoreIcons';
 import { tractionLanding } from '@/content/copy';
-import { APP_STORE_URL, playStoreUrlWithReferrer, type MobilePlatform } from '@/lib/traction';
+import { landingStoreHref, type MobilePlatform } from '@/lib/traction';
 
 const { badges } = tractionLanding;
-
-/** Links to the Play Store record the landing page as the install source. */
-export const PLAY_URL = playStoreUrlWithReferrer('softmaxco', 'landing');
 
 /** A phone is only offered its own store; anything else is offered both. */
 export function storesFor(platform: MobilePlatform) {
@@ -27,21 +24,33 @@ function StoreLabel({ kicker, name }: { kicker: string; name: string }) {
   );
 }
 
-/** Both stores side by side; on a phone, only its own. They stack on phones. */
-export default function StoreButtons({ platform, className = '' }: { platform: MobilePlatform; className?: string }) {
+/**
+ * Both stores side by side; on a phone, only its own. They stack on phones.
+ * On a phone the badge goes through /traction/landing, so the install is
+ * attributed to the landing page and the `campaign` it was reached with.
+ */
+export default function StoreButtons({
+  platform,
+  campaign,
+  className = '',
+}: {
+  platform: MobilePlatform;
+  campaign: string | null;
+  className?: string;
+}) {
   const stores = storesFor(platform);
   return (
     <div
       className={`flex flex-col gap-3 self-stretch md:flex-row md:flex-wrap md:justify-center md:self-auto ${className}`}
     >
       {stores.apple && (
-        <a href={APP_STORE_URL} aria-label={badges.appStoreAria} className={store}>
+        <a href={landingStoreHref(platform, 'ios', campaign)} aria-label={badges.appStoreAria} className={store}>
           <AppleIcon size={20} />
           <StoreLabel kicker={badges.appStoreKicker} name={badges.appStoreName} />
         </a>
       )}
       {stores.play && (
-        <a href={PLAY_URL} aria-label={badges.playAria} className={store}>
+        <a href={landingStoreHref(platform, 'android', campaign)} aria-label={badges.playAria} className={store}>
           <PlayIcon size={18} />
           <StoreLabel kicker={badges.playKicker} name={badges.playName} />
         </a>

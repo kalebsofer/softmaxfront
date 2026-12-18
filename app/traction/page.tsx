@@ -10,6 +10,7 @@ import {
   TRACTION_ANDROID_PACKAGE,
   TRACTION_APP_STORE_ID,
   detectPlatform,
+  parseCampaign,
   type MobilePlatform,
 } from '@/lib/traction';
 import Features from './_components/Features';
@@ -123,7 +124,7 @@ function Faq() {
   );
 }
 
-function Download({ platform }: { platform: MobilePlatform }) {
+function Download({ platform, campaign }: { platform: MobilePlatform; campaign: string | null }) {
   const { cta } = copy;
   return (
     <section
@@ -133,7 +134,7 @@ function Download({ platform }: { platform: MobilePlatform }) {
       <Eyebrow>{cta.eyebrow}</Eyebrow>
       <h2 className={titleSection}>{cta.title}</h2>
       <p className={lead}>{cta.lead}</p>
-      <StoreButtons platform={platform} className="mt-2" />
+      <StoreButtons platform={platform} campaign={campaign} className="mt-2" />
     </section>
   );
 }
@@ -167,9 +168,12 @@ function Footer() {
   );
 }
 
-export default function TractionLandingPage() {
+export default function TractionLandingPage({ searchParams }: { searchParams: { utm_campaign?: string | string[] } }) {
   // Phones are offered only their own store; reading the user agent makes the page dynamic.
   const platform = detectPlatform(headers().get('user-agent') ?? '');
+  // A campaign the visit arrived with (a website-traffic ad) follows the badge into AppsFlyer as `c`.
+  const rawCampaign = searchParams.utm_campaign;
+  const campaign = parseCampaign(Array.isArray(rawCampaign) ? rawCampaign[0] : rawCampaign);
 
   return (
     <div
@@ -179,12 +183,12 @@ export default function TractionLandingPage() {
       <div className="mx-auto max-w-[1400px] overflow-hidden bg-tl-background md:rounded-[40px] md:border md:border-tl-divider-subtle">
         <Nav />
         <main>
-          <Hero platform={platform} />
+          <Hero platform={platform} campaign={campaign} />
           <Features />
           <HowItWorks />
           <Proof />
           <Faq />
-          <Download platform={platform} />
+          <Download platform={platform} campaign={campaign} />
         </main>
         <Footer />
       </div>

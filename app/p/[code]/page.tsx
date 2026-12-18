@@ -7,11 +7,10 @@ import type { Metadata } from 'next';
 import Footer from '@/components/Footer';
 import OpenInAppButton from '@/components/OpenInAppButton';
 import { tractionLanding as landing } from '@/content/copy';
-import { APP_STORE_URL, PLAY_STORE_URL, detectPlatform } from '@/lib/traction';
+import { APP_STORE_URL, PLAY_STORE_URL, detectPlatform, isBot } from '@/lib/traction';
 import {
   appStoreRedeemUrl,
   formatEndDate,
-  isBot,
   lookupPartner,
   normalizePartnerCode,
   offerLine,

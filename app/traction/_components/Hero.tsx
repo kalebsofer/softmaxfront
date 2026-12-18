@@ -28,7 +28,7 @@ const RISE_ORDER = [1, 0, 2];
  * app screens rising out of its bottom edge and a milestone chip and a
  * reaction badge floating over them.
  */
-export default function Hero({ platform }: { platform: MobilePlatform }) {
+export default function Hero({ platform, campaign }: { platform: MobilePlatform; campaign: string | null }) {
   return (
     <section id="top" className="tl-hero-wash relative mx-3.5 overflow-hidden rounded-[20px] md:mx-5 md:rounded-[32px]">
       <div className={`${wrap} flex flex-col items-center gap-4 pt-11 text-center md:gap-5 md:pt-[72px]`}>
@@ -36,7 +36,7 @@ export default function Hero({ platform }: { platform: MobilePlatform }) {
           {hero.title}
         </h1>
         <p className={`${lead} max-w-[560px]`}>{hero.lead}</p>
-        <StoreButtons platform={platform} className="mt-2" />
+        <StoreButtons platform={platform} campaign={campaign} className="mt-2" />
 
         <div className="relative mt-5 flex h-[290px] w-full items-start justify-center gap-3 md:mt-9 md:h-[400px] md:gap-6 lg:h-[520px] lg:gap-8">
           {hero.screens.map((screen, i) => (
